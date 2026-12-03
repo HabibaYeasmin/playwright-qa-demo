@@ -17,8 +17,8 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps chromium
-    - name: Run Playwright tests tests/login.spec.js --project=chromium
-      run: npx playwright test
+    - name: Run Playwright tests
+      run: npx playwright test tests/login.spec.js --project=chromium
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
